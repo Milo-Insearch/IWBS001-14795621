@@ -40,3 +40,9 @@ th, td {
   border-color: #99000D;
   font-family:georgia;
 }
+
+th, td a:hover {
+  border-style: ridge;
+  border-color: #FCBBA1;
+  font-family:georgia;
+}
