@@ -34,3 +34,9 @@ footer {
   background-color: #99000D;
   font-family: Arial, sans-serif;
 }
+
+th, td {
+  border-style: ridge;
+  border-color: #99000D;
+  font-family:georgia;
+}
