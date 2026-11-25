@@ -1,28 +1,36 @@
+
 body {
-  background-color: #CB181D;
+  background-color: #FFF1D6;
+  font-family: Arial, sans-serif;
 }
 
-h1, h2, {
+h1, h2 {
   color: #99000D;
-  text-align:center;
+  text-align: center;
+  font-family: Georgia, serif;
 }
 
 h3, h4, h5, h6 {
   color: #99000D;
+  font-family: Georgia, serif;
 }
 
 p {
   color: #FCBBA1;
+  font-family: Arial, sans-serif;
 }
 
 header {
   background-color: #99000D;
+  font-family: Georgia, serif;
 }
 
 nav {
   background-color: #A50F15;
+  font-family: Arial, sans-serif;
 }
 
 footer {
   background-color: #99000D;
+  font-family: Arial, sans-serif;
 }
