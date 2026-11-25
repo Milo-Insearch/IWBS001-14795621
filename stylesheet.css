@@ -1,9 +1,23 @@
 body {
-  background-color:#CB181D;
+  background-color: #CB181D;
 }
-h1 {
-  color:#99000D;
+
+h1, h2, h3, h4, h5, h6 {
+  color: #99000D;
 }
+
 p {
-  color:#FCBBA1;
+  color: #FCBBA1;
+}
+
+header {
+  background-color: #99000D;
+}
+
+nav {
+  background-color: #A50F15;
+}
+
+footer {
+  background-color: #99000D;
 }
