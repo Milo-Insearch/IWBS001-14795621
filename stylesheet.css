@@ -1,0 +1,49 @@
+
+body {
+  background-color: #FFF1D6;
+  font-family: Arial, sans-serif;
+}
+
+h1, h2 {
+  color: #99000D;
+  text-align: center;
+  font-family: Georgia, serif;
+}
+
+h3, h4, h5, h6 {
+  color: #99000D;
+  font-family: Georgia, serif;
+}
+
+p {
+  color: #5D0000;
+  font-family: Georgia, serif;
+}
+
+header {
+  background-color: #99000D;
+  font-family: Georgia, serif;
+}
+
+nav {
+  background-color: #A50F15;
+  font-family: Arial, sans-serif;
+}
+
+footer {
+  background-color: #99000D;
+  font-family: Arial, sans-serif;
+}
+
+th, td {
+  border-style: ridge;
+  border-color: #99000D;
+  font-family:georgia;
+}
+
+button {
+    padding: 14px 24px;
+    font-size: 16px;
+    min-height: 44px;
+    cursor: pointer;
+}
