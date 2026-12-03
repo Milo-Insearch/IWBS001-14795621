@@ -7,7 +7,13 @@ body {
 }
 
 header {
-  margin:0px;
+  margin: 0;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  text-align: center;
   padding: 20px;
 }
 
@@ -15,7 +21,7 @@ header ul a {
   text-transform: uppercase;
 }
 
-header .logo a {
+.logo a {
   background-image: url("images/logo.png");
   background-size: 80px;
   background-position: center;
@@ -26,17 +32,6 @@ header .logo a {
   width: 80px;
   top:-25px;
   text-indent: -99999999px;
-}
-
-header .background {
-  background-image: url("images/background.png");
-  background-size: 100px;
-  background-position: center;
-}
-
-section {
-  display: flex;
-  flex-direction: row;
 }
 
 div {
@@ -64,25 +59,35 @@ div {
   height:180px;
 }
 
-
 footer {
   background: #F4E7D3;
-  color: gray;
+  color: #5D0000;
   font-size: 12px;
-  padding: 20px 20px;
+  padding: 20px;
   text-align: center;
 }
 
+footer p {
+  color: #5D0000;
+  font-weight: bold;
+}
+
+footer a {
+  color: #99000D;
+}
 
 nav {
-	display: flex;
-	flex-direction: row;
+  display: flex;
+  flex-direction: row;
+  position: relative;
+  left: -10px;
 }
 
 nav ul {
   margin: auto;
+  padding: 0;
   display: flex;
-  flex-direction: row;
+  align-items: center;
 }
 
 nav li {
@@ -90,9 +95,25 @@ nav li {
   display: inline-block;
 }
 
-/* Responsive Rules */
-@media screen and () {
-  
+@media screen and (max-width: 600px) {
+  nav {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    max-width: 100%;
+  }
+
+  nav ul {
+    margin: auto;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    max-width: 100%;
+  }
+
+  nav li {
+    padding: 5px;
+  }
 }
 
 a {
@@ -118,11 +139,114 @@ p {
   font-family: Georgia, serif;
 }
 
-button {
-    padding: 14px 24px;
-    font-size: 16px;
-    min-height: 44px;
-    cursor: pointer;
+table {
+  text-align: center;
+  color: #5D0000;
+  table-layout: fixed;
+  width: 100%;
 }
 
+tr {
+  border-bottom: 1px solid #ddd;
+}
 
+tr:nth-child(even) {
+  background-color: #F4E7D3;
+}
+
+tr:hover {
+  background-color: #5D0000;
+  color: #F4E7D3;
+}
+
+.current-location {
+  background-color: #5D0000;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 30px;
+  gap: 15px;
+}
+
+.current-location h2, 
+.current-location p {
+  color: #F4E7D3;
+  font-weight: bold;
+  display: inline-block;
+}
+
+.introduction {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 30px;
+}
+
+.find-us-button {
+  display: inline-block;
+  background-color: #99000D;
+  color: #F4E7D3;
+  padding: 14px 30px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.find-us-button:hover {
+  background-color: #F1505D;
+  color: white;
+}
+
+.schedule {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+}
+
+.schedule p {
+  color: #5D0000;
+  max-width: 600px;
+}
+
+.schedule table {
+  width: 80%;
+  margin: 20px;
+  border-collapse: collapse;
+}
+
+.schedule th {
+  background-color: #99000D;
+  color: #F4E7D3;
+  padding: 15px;
+}
+
+.schedule td {
+  padding: 15px;
+}
+
+.menu-introduction {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+.menu-items {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 20px;
+}
+
+.menu-item {
+  background-color: #F4E7D3;
+  width: 250px;
+  margin: 15px;
+  padding: 20px;
+  text-align: center;
+  border-radius: 8px;
+}
