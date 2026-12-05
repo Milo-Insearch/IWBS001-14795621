@@ -176,7 +176,7 @@ tr:hover {
   display: inline-block;
 }
 
-.introduction {
+.main-introduction {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -227,10 +227,11 @@ tr:hover {
   padding: 15px;
 }
 
-.menu-introduction {
+.alt-introduction {
   display: flex;
   flex-direction: column;
   text-align: center;
+  align-items: center;
 }
 
 .menu-items {
